@@ -1,7 +1,19 @@
 听松观 · 单人庭院
 
-庭院建筑、松树、角色、道具和木石纹理由项目的程序化场景生成。
+水院的正殿、筒板瓦屋面、斗拱、月洞门、拱桥、茶寮、树形与陈设由听松观项目建模。
+闲云和清虚的模型与贴图由本项目的角色三视图生成。单人版的角色骨架由空场景独立建立。
 签诗与解读取自听松观签库。环境声与茶盏声由 Web Audio 实时合成。
+
+庭院使用 Poly Haven 的以下素材，采用 CC0 1.0。木纹裁制为柱身表面，灰泥调为粉墙色，针叶照片重新排成枝簇，林地全景经过色调映射。游戏贴图使用 WebP。
+石板（Stone Tiles 02） https://polyhaven.com/a/stone_tiles_02
+木板（Wood Planks） https://polyhaven.com/a/wood_planks
+灰泥（Plastered Wall 04） https://polyhaven.com/a/plastered_wall_04
+林地（Forest Floor） https://polyhaven.com/a/forest_floor
+苔石（Mossy Rock） https://polyhaven.com/a/mossy_rock
+花岗石（Granite Tile） https://polyhaven.com/a/granite_tile
+松针与树皮（Pine Tree 01，使用贴图） https://polyhaven.com/a/pine_tree_01
+远山天光（Alps Field，全景） https://polyhaven.com/a/alps_field
+https://polyhaven.com/license
 
 正殿三清坐像由项目在 Blender 中建模并以顶点颜色上色。陈设、法器和衣褶的视觉参考如下。
 
