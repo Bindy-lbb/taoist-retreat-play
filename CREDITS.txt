@@ -1,0 +1,44 @@
+听松观 · 单人庭院
+
+庭院建筑、松树、角色、道具和木石纹理由项目的程序化场景生成。
+签诗与解读取自听松观签库。环境声与茶盏声由 Web Audio 实时合成。
+
+正殿三清坐像由项目在 Blender 中建模并以顶点颜色上色。陈设、法器和衣褶的视觉参考如下。
+
+Huangdan2060，《Statues of Sanqing, Taogong Temple》，CC0 1.0。
+https://commons.wikimedia.org/wiki/File:Statues_of_Sanqing,_Taogong_Temple.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+lienyuan lee，《天元宮 Tianyuan Temple - panoramio (1)》，CC BY 3.0。
+参考照片中的群像布局，重新构成三维坐像、法器与配色。
+https://commons.wikimedia.org/wiki/File:天元宮_Tianyuan_Temple_-_panoramio_(1).jpg
+https://creativecommons.org/licenses/by/3.0/
+
+陈彦清，《老子坐像》，1438 年，大都会艺术博物馆藏。馆方藏品图为公有领域。
+https://www.metmuseum.org/art/collection/search/39488
+
+三维渲染、镜头控制与 glTF 加载使用 Three.js r180，采用 MIT 许可。
+https://github.com/mrdoob/three.js/tree/r180
+
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

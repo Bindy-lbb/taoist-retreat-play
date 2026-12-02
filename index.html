@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#344c3c"><meta name="description" content="在听松观做一位闲闲的小道士。静坐、扫叶、煮茶，找道长求一支签。">
+  <title>听松观 · 单人庭院</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23344c3c'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-size='43' fill='%23f5ecd7'%3E松%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./courtyard-EQKYKE6F.css">
+</head>
+<body>
+  <main id="game" aria-label="听松观庭院">
+    <div id="world" aria-label="真实三维庭院"><button id="master-hotspot" class="world-label" aria-label="与清虚道长聊聊">清虚道长 <span>聊聊 ↗</span></button><button id="tea-hotspot" class="world-label" aria-label="到茶桌煮茶">茶正好 <span>坐坐 ↗</span></button></div>
+    <header><div class="brand"><h1>听松观</h1><p><span></span>松风入座，片刻清闲</p></div><nav aria-label="环境设置"><button id="weather" class="pill"></button><button id="sound" class="pill"></button><button id="settings" class="pill"></button></nav></header>
+    <aside class="mood-note"><h2 id="mood-title">今日无事，只管自在</h2><p id="mood-copy">点击走动 · 拖动视角 · 滚轮远近</p></aside>
+    <nav class="camera-bar" aria-label="视角控制"><button id="camera-left" aria-label="向左旋转视角">↶</button><button id="camera-reset" aria-label="复位视角">回正</button><button id="camera-right" aria-label="向右旋转视角">↷</button></nav>
+    <button id="courtyard-prompt" class="pill" hidden></button>
+    <div id="action-status" role="status" aria-live="polite"></div>
+    <nav class="action-bar" aria-label="庭院活动"><button data-action="meditate"></button><button data-action="sweep"></button><button data-action="painting"></button><button data-action="tea"></button><button data-action="fortune" class="primary"></button></nav>
+    <button id="journal" class="journal-button" aria-label="打开签册"><span>签<br>册</span><small id="journal-count">〇</small></button>
+    <div id="loading" class="loading"><span>听松观</span><p>推开山门，等一阵松风……</p></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <dialog id="panel" aria-labelledby="panel-title"><div id="panel-body"></div><button id="close-panel" class="close" aria-label="关闭">×</button></dialog>
+  <script type="module" src="./game-QH7OEKFT.js"></script>
+</body>
+</html>
